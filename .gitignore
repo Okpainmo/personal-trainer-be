@@ -12,8 +12,6 @@ coverage.html
 coverage.txt
 
 # Env files
-.env
-.env.local
 *.env
 
 # Secrets / service-account credential files. Patterns cover the
@@ -31,7 +29,6 @@ AuthKey_*.p8
 
 # IDE / editor
 .idea/
-.vscode/
 *.swp
 .DS_Store
 
@@ -45,3 +42,9 @@ AuthKey_*.p8
 tokenserver.log
 
 token
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
